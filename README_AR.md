@@ -18,6 +18,7 @@
 
 <p>
   <a href="https://plugins.jetbrains.com/plugin/35226-composebridge"><img src="https://img.shields.io/badge/JetBrains%20Marketplace-ComposeLintAI-blue.svg?logo=jetbrains&logoColor=white" alt="JetBrains Marketplace" /></a>
+  <a href="https://plugins.jetbrains.com/plugin/36095-composelintai-pro"><img src="https://img.shields.io/badge/JetBrains%20Marketplace-ComposeLintAI%20Pro-10B981.svg?logo=jetbrains&logoColor=white" alt="JetBrains Marketplace Pro" /></a>
   <a href="https://glama.ai/mcp/servers/TechsOneAi/ComposeLintAI"><img src="https://glama.ai/mcp/servers/TechsOneAi/ComposeLintAI/badges/score.svg" alt="Glama MCP" /></a>
   <a href="https://m8ven.ai/badge/mcp/jalal591-compose-bridge-rapm1x?s=readme"><img src="https://m8ven.ai/badge/mcp/jalal591-compose-bridge-rapm1x" alt="M8ven Score" /></a>
   <a href="https://mcpmarket.com/server/composebridge?utm_source=readme&utm_medium=badge"><img src="https://mcpmarket.com/badge/server/composebridge.svg?style=compact" alt="Listed on MCP Market" /></a>
@@ -30,7 +31,9 @@
 </p>
 
 <p>
-  <a href="https://github.com/TechsOneAi/ComposeLintAI/releases/download/1.2.0/ComposeLintAI-Designer-v1.0.0.apk"><img src="https://img.shields.io/badge/Android_App-Download_Designer_v1.0.0_(1.26_MB)-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Download Designer APK" /></a>
+  <a href="https://github.com/TechsOneAi/TechsOneAI-Studio/releases/download/v1.0.0-beta/TechsOneAI.Studio-1.0.0.msi"><img src="https://img.shields.io/badge/Windows-TechsOneAI_Studio_v1.0.0_(MSI)-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="تحميل TechsOneAI Studio لويندوز" /></a>
+  &nbsp;
+  <a href="https://github.com/TechsOneAi/TechsOneAI-Studio/releases/download/v1.0.0-beta/TOA-Studio-1.0.0.apk"><img src="https://img.shields.io/badge/Android-TOA_Studio_v1.0.0_(APK)-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="تحميل TOA Studio لأندرويد" /></a>
 </p>
 
 ### 📰 أبرز الظهورات الإعلامية
@@ -65,49 +68,52 @@
 | **حوكمة وكلاء الذكاء الاصطناعي** | مراجعة فروقات أساسية وتراجع | **البوابات الذهبية الخمس (5 Golden Gates)**، **Shadow PSI Validator** (حماية AST والأنواع قبل الكتابة)، و**قاطع الدائرة (Circuit Breaker)** |
 | **الديون التقنية وإيصالات التحقق** | سجل أنماط أساسي (`PatternJournal`) | **Agent Debt Scanner** (بصمة AST هيكلية) و**إيصالات AER-1 المشفرة** (`.composebridge-state/receipts/`) |
 | **فحص CI الموحد** | فحص يدوي داخل الـ IDE | **أداة `.composelintai.json` الموحدة** عبر الـ IDE وسطر الأوامر `--check` مع دعم وضعي `warn` و `block` |
+| **المزامنة مع المحرر المرئي** | تصدير مستقل فقط | **مزامنة حية ثنائية الاتجاه** مع [**TechsOneAI Studio**](https://github.com/TechsOneAi/TechsOneAI-Studio) (سطح المكتب `Pull ↓`/`Sync ↑` والهاتف عبر QR على المنفذ `8714`) |
 | **أدوات MCP والتكامل** | 34+ أداة MCP عبر Python | **39 أداة MCP أصلية على JVM** + إعداد بنقرة واحدة (`MCP Setup`) لوكلاء Antigravity و Cursor و Claude Desktop و Gemini |
 | **الترخيص والدعم** | رخصة Apache 2.0 مفتوحة المصدر | ترخيص تجاري عبر [متجر JetBrains الرسمي](https://plugins.jetbrains.com/plugin/36095-composelintai-pro) ([شروط Pro](PRO_TERMS.md)) |
 
-### 🚀 ComposeLintAI Pro — رابط المتجر الرسمي وعروض إطلاق Product Hunt
----
-
-## 🎨 محرر ComposeLintAI Designer (تطبيق أندرويد)
-
-صمّم واجهات Jetpack Compose بصرياً من هاتفك مباشرة، وصدّر مشروع Kotlin/Compose نظيفاً وجاهزاً للبناء بصيغة (`.zip`) مع فصل كامل للتوكنات (`AppColors`، `AppDimens`، `AppStrings`) ومكوّنات قابلة لإعادة الاستخدام.
-
-<p align="right">
-  <a href="https://github.com/TechsOneAi/ComposeLintAI/releases/download/1.2.0/ComposeLintAI-Designer-v1.0.0.apk">
-    <img src="https://img.shields.io/badge/تحميل_التطبيق_مباشرة-APK_v1.0.0_(1.26_MB)-16A34A?style=for-the-badge&logo=android&logoColor=white" alt="تحميل ComposeLintAI Designer APK"/>
-  </a>
-  <a href="https://github.com/TechsOneAi/ComposeLintAI/releases/tag/1.2.0">
-    <img src="https://img.shields.io/badge/تفاصيل_الإصدار-Release_Notes-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="تفاصيل الإصدار"/>
-  </a>
-</p>
-
-- **تصميم مرئي مباشر:** سحب وإفلات مع معاينة فورية للوضع الليلي والنهاري، ومكتبة قوالب (`Blueprints`) وعناصر ذرية بمعاينات بصرية مصغّرة.
-- **تصدير معماري نظيف (`.zip`):** حقن عند الطلب للتوكنات، إعادة استخدام ذكية للمكوّنات، ودعم كامل للغة العربية (RTL).
-- **حجم خفيف جداً:** ~1.26 ميجابايت فقط (نسخة Release محسّنة ومحمية بـ R8).
-
-> **تنبيه الترخيص:** رخصة `Apache-2.0` تخص الكود المفتوح في هذا المستودع فقط، بينما يُوزّع تطبيق **ComposeLintAI Designer (APK)** مجاناً للاستخدام كملف تنفيذي مغلق المصدر، وجميع حقوق كوده المصدري محفوظة.
-> 
+### 🚀 ComposeLintAI Pro — المتجر الرسمي على JetBrains Marketplace
 
 ثبّت **ComposeLintAI Pro** مباشرة من متجر JetBrains الرسمي:  
-👉 **[تثبيت ComposeLintAI Pro من JetBrains Marketplace](https://plugins.jetbrains.com/plugin/36095-composelintai-pro)**
-
-**🎉 عروض إطلاق Product Hunt** *(تُطبَّق تلقائياً عند الدفع دون الحاجة إلى كود خصم)*:
-- **أول 100 مطور فردي:** **مجاناً بنسبة 100%** لمدة سنة كاملة (للاشتراك السنوي).
-- **الـ 900 مطور فردي التاليون:** **خصم 50%** لمدة سنة كاملة.
-- **أول 30 شركة وفريق عمل:** **خصم 50%** لمدة سنة كاملة.
+👉 **[تثبيت ComposeLintAI Pro (`36095-composelintai-pro`) من JetBrains Marketplace](https://plugins.jetbrains.com/plugin/36095-composelintai-pro)**
 
 ---
 
-### 📥 التحميل المباشر والتثبيت السريع (v1.1.9)
+### 📥 التحميل المباشر والتثبيت السريع — النسخة المجانية (v1.1.9)
 
 | الحزمة | ملف التثبيت (.zip / .aar) | طريقة التثبيت السريع |
 |---|---|---|
-| **إضافة بيئة التطوير (Android Studio / IntelliJ)** | [🚀 **تثبيت من متجر JetBrains Marketplace الرسمي**](https://plugins.jetbrains.com/plugin/35226-composebridge)<br>أو [📦 **تحميل ComposeLintAI-1.1.9.zip**](https://github.com/TechsOneAi/ComposeLintAI/raw/main/dist/ComposeLintAI-1.1.9.zip) | التثبيت بضغطة زر من المتجر مباشرة، أو في Android Studio: Settings ➔ Plugins ➔ ⚙️ ➔ Install Plugin from Disk... |
-| **مكتبة أندرويد الأساسية (Runtime)** | [📦 **تحميل composebridge-runtime-release.aar**](https://github.com/TechsOneAi/ComposeLintAI/raw/main/dist/composebridge-runtime-release.aar) | ضعه في implementation لضمان أمان البناء في وضعي Debug و Release |
-| **مكتبة أندرويد لـ Jetpack Compose (Agent)** | [📦 **تحميل composebridge-agent-release.aar**](https://github.com/TechsOneAi/ComposeLintAI/raw/main/dist/composebridge-agent-release.aar) | انسخ الملف إلى مجلد pp/libs/ أو ضعه في debugImplementation |
+| **إضافة بيئة التطوير (Android Studio / IntelliJ)** | [🚀 **تثبيت من متجر JetBrains Marketplace الرسمي**](https://plugins.jetbrains.com/plugin/35226-composebridge)<br>أو [📦 **تحميل ComposeLintAI-1.1.9.zip**](https://github.com/TechsOneAi/ComposeLintAI/raw/main/dist/ComposeLintAI-1.1.9.zip) | التثبيت بضغطة زر من المتجر مباشرة، أو في Android Studio: `Settings` ➔ `Plugins` ➔ `⚙️` ➔ `Install Plugin from Disk...` |
+| **مكتبة أندرويد الأساسية (Runtime)** | [📦 **تحميل composebridge-runtime-release.aar**](https://github.com/TechsOneAi/ComposeLintAI/raw/main/dist/composebridge-runtime-release.aar) | ضعه في `implementation` لضمان أمان البناء في وضعي Debug و Release |
+| **مكتبة أندرويد لـ Jetpack Compose (Agent)** | [📦 **تحميل composebridge-agent-release.aar**](https://github.com/TechsOneAi/ComposeLintAI/raw/main/dist/composebridge-agent-release.aar) | انسخ الملف إلى مجلد `app/libs/` وضعه في `debugImplementation` |
+
+---
+
+## 🎨 محرر TechsOneAI Studio (ويندوز وأندرويد — Beta)
+
+صمّم شاشات **Jetpack Compose** و**Kotlin Multiplatform (KMP)** بصرياً على ويندوز أو أندرويد، وولّد تلقائياً مخططات **Room** و**Preferences DataStore**، وصدّر مشاريع Gradle مستقلة (`.zip`)، أو زامن الشاشات مباشرةً مع Android Studio عبر **ComposeLintAI Pro v1.2.5+**.
+
+<p align="right">
+  <a href="https://github.com/TechsOneAi/TechsOneAI-Studio/releases/download/v1.0.0-beta/TechsOneAI.Studio-1.0.0.msi">
+    <img src="https://img.shields.io/badge/Windows_MSI-TechsOneAI_Studio_v1.0.0-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="تحميل TechsOneAI Studio لويندوز"/>
+  </a>
+  <a href="https://github.com/TechsOneAi/TechsOneAI-Studio/releases/download/v1.0.0-beta/TOA-Studio-1.0.0.apk">
+    <img src="https://img.shields.io/badge/Android_APK-TOA_Studio_v1.0.0_(2.18_MB)-16A34A?style=for-the-badge&logo=android&logoColor=white" alt="تحميل TOA Studio لأندرويد"/>
+  </a>
+  <a href="https://github.com/TechsOneAi/TechsOneAI-Studio">
+    <img src="https://img.shields.io/badge/مستودع_المحرر-Docs_%26_Workflow-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="مستودع TechsOneAI Studio"/>
+  </a>
+</p>
+
+- **تصميم مرئي مباشر وChrome Studio:** سحب وإفلات مع معاينة فورية للوضع الليلي والنهاري، ومكتبة قوالب (`Blueprints`)، وتخصيص كامل لـ `TopBar` و`BottomBar`.
+- **استنتاج تلقائي لمخطط البيانات:** توليد تلقائي لـ **Room Entities** ومفاتيح **Preferences DataStore** مباشرةً من حقول الواجهة.
+- **مزامنة حية ثنائية الاتجاه وQR:** مزامنة فورية من سطح المكتب (`Pull ↓` / `Sync ↑`) أو عبر مسح رمز QR واحد من الهاتف على المنفذ `8714` إلى تبويب **Changes → Designer Files**.
+- **تصدير معماري نظيف (`.zip`):** تصدير مشاريع Compose / KMP كاملة وجاهزة للبناء مع Gradle Wrapper ودعم كامل للغة العربية (RTL).
+- **الدليل الكامل:** طالع خطوات العمل التفصيلية في [**TechsOneAI-Studio / `WORKFLOW.md`**](https://github.com/TechsOneAi/TechsOneAI-Studio/blob/main/WORKFLOW.md).
+
+> **تنبيه الترخيص:** رخصة `Apache-2.0` تخص الكود المفتوح في هذا المستودع فقط، بينما يُوزّع **TechsOneAI Studio** (نسخة Windows MSI ونسخة Android `TOA Studio` APK) كبرمجية تنفيذية مغلقة المصدر عبر مستودع [`TechsOneAi/TechsOneAI-Studio`](https://github.com/TechsOneAi/TechsOneAI-Studio)، وجميع الحقوق محفوظة.
+
+---
 
 **ComposeLintAI** هي حزمة أدوات للمطورين تربط تطبيق Compose (KMP/Android) بمحرر الأكواد أو وكيل الذكاء الاصطناعي الخاص بك.
 
@@ -125,13 +131,11 @@
 
 ### 🎬 شاهد المشروع أثناء العمل ولقطات الشاشة
 
-اضغط على المعاينة لمشاهدة الفيديو التجريبي على YouTube وتعديل الواجهة لحظياً:
+شاهد بناء تطبيق كامل ومزامنته بـ QR، وحوكمة AST، وتعديل الواجهة لحظياً على جهاز حقيقي:
 
-<p align="center">
-  <a href="https://youtu.be/Hywyq7cBdDM">
-    <img src="https://img.youtube.com/vi/Hywyq7cBdDM/hqdefault.jpg" alt="شاهد العرض الحي — ComposeLintAI يعدل جهازاً حقيقياً" width="70%" style="border-radius: 8px;" />
-  </a>
-</p>
+| 🎨 بناء ومزامنة QR في دقيقتين | ⚡ حوكمة AST بدون إعادة بناء | 📱 التعديل الحي على الهاتف |
+| :---: | :---: | :---: |
+| [![TechsOneAI Studio QR Sync Demo](https://img.youtube.com/vi/W_3NWFafqkc/hqdefault.jpg)](https://youtube.com/shorts/W_3NWFafqkc?feature=share) | [![Zero-Gradle AST Governance](https://img.youtube.com/vi/t7N5yfCB_RU/hqdefault.jpg)](https://www.youtube.com/watch?v=t7N5yfCB_RU) | [![شاهد العرض الحي — ComposeLintAI](https://img.youtube.com/vi/Hywyq7cBdDM/hqdefault.jpg)](https://youtu.be/Hywyq7cBdDM) |
 
 #### 📸 لقطات الشاشة وتكامل بيئة التطوير مع الهاتف
 
@@ -179,6 +183,7 @@ composebridge/
 ├── server/      # خادم WebSocket + خادم MCP + مُعدّل الكود الجراحي
 ├── plugin/      # إضافة Android Studio (5 تبويبات)
 └── docs/        # التوثيق المعماري وأدلة الإعداد
+
 ```
 
 ---
@@ -204,9 +209,11 @@ composebridge/
 
 1. **افتح نافذة الأدوات (ToolWindow)**: في Android Studio، افتح نافذة **ComposeLintAI** من الشريط الجانبي الأيمن.
 2. **شغّل السيرفر**: اضغط على زر **▶ Start Bridge**.
-   - تقوم الإضافة بتشغيل `server.py` في الخلفية وتطبيق أمر `adb reverse tcp:8711 tcp:8711` تلقائياً.
-   - تتغير الحالة مباشرة إلى `🟢 Bridge Running`.
-   - *(اختياري)* يمكنك تفعيل **Auto-start Bridge Server** من **Settings → ComposeLintAI** لتشغيل السيرفر تلقائياً بمجرد فتح المشروع.
+* تقوم الإضافة بتشغيل `server.py` في الخلفية وتطبيق أمر `adb reverse tcp:8711 tcp:8711` تلقائياً.
+* تتغير الحالة مباشرة إلى `🟢 Bridge Running`.
+* *(اختياري)* يمكنك تفعيل **Auto-start Bridge Server** من **Settings → ComposeLintAI** لتشغيل السيرفر تلقائياً بمجرد فتح المشروع.
+
+
 3. **أضف الـ Agent** إلى مشروعك وقم بتهيئته (انظر الخطوات بالأسفل).
 
 ---
@@ -216,63 +223,85 @@ composebridge/
 هذا الخيار مخصص لمساعدي البرمجة بالذكاء الاصطناعي (Claude Desktop، Cursor، Antigravity IDE، Cline) أو في حال أردت تشغيل الخادم يدوياً عبر الطرفية:
 
 1. **تشغيل الخادم المحلي يدوياً**:
-   ```bash
-   cd server
-   pip install -r requirements.txt
-   python server.py
-   ```
+```bash
+cd server
+pip install -r requirements.txt
+python server.py
+
+```
+
+
 2. **توجيه المنفذ للهاتف عبر ADB**:
-   ```bash
-   adb reverse tcp:8711 tcp:8711
-   ```
-*(ملاحظة: إذا كنت تستخدم وكلاء الذكاء الاصطناعي عبر بروتوكول MCP فقط، فلا تحتاج لهاتف أو لأمر adb reverse؛ راجع قسم [خادم MCP](#-خادم-mcp-لوكلاء-الذكاء-الاصطناعي) أدناه).*
+```bash
+adb reverse tcp:8711 tcp:8711
+
+```
+
+
+
+*(ملاحظة: إذا كنت تستخدم وكلاء الذكاء الاصطناعي عبر بروتوكول MCP فقط، فلا تحتاج لهاتف أو لأمر adb reverse؛ راجع قسم [خادم MCP](https://www.google.com/search?q=%23-ai-agent-integration-mcp---%D8%AA%D9%83%D8%A7%D9%85%D9%84-%D9%88%D9%83%D9%84%D8%A7%D8%A1-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A) أدناه).*
 
 ### 🌍 الاتصال عن بُعد (ميزة تجريبية - Experimental)
 
 يمكنك ضبط وتعديل واجهات Jetpack Compose عبر الإنترنت (بيانات الهاتف، شبكات Wi-Fi مختلفة، أو أثناء العمل عن بُعد) دون الحاجة لكابل USB باستخدام **Tailscale Funnel**:
 
 #### المتطلبات الأساسية:
-- تثبيت تطبيق [Tailscale](https://tailscale.com/download) على جهاز الكمبيوتر والهاتف الذكي.
-- إنشاء حساب Tailscale (مجاني تماماً للاستخدام الشخصي).
+
+* تثبيت تطبيق [Tailscale](https://tailscale.com/download) على جهاز الكمبيوتر والهاتف الذكي.
+* إنشاء حساب Tailscale (مجاني تماماً للاستخدام الشخصي).
 
 #### خطوات التشغيل بالتفصيل:
 
 ##### الخطوة 1: إعداد سياسات Tailscale (ACL) - خطوة حاسمة!
+
 بشكل افتراضي، لا تسمح خدمة Tailscale بتشغيل خاصية Funnel ما لم يتم تفعيلها صراحة في سياسات التحكم بالوصول (Access Controls). قبل تشغيل أمر الـ Funnel:
+
 1. اذهب إلى لوحة تحكم [Tailscale Admin Console - Access Controls](https://login.tailscale.com/admin/acls).
 2. في محرر سياسات الـ JSON، أضف الكود التالي داخل القوسين الرئيسيين `{ ... }`:
-   ```json
-   "nodeAttrs": [
-     {
-       "target": ["*"],
-       "attr": ["funnel"]
-     }
-   ]
-   ```
+```json
+"nodeAttrs": [
+  {
+    "target": ["*"],
+    "attr": ["funnel"]
+  }
+]
+
+```
+
+
 3. اضغط على **Save** لحفظ التغييرات.
+
 > [!IMPORTANT]
 > **تحذير هام:** بدون هذه الخطوة، لن يعمل أمر `tailscale funnel 8711` وستظهر رسالة خطأ تفيد بعدم السماح: `funnel not allowed by ACLs`.
 
 ##### الخطوة 2: تشغيل Tailscale Funnel على جهاز الكمبيوتر
+
 1. افتح تطبيق Tailscale وسجّل الدخول.
 2. في موجه الأوامر (Terminal / PowerShell)، شغّل الأمر التالي:
-   ```bash
-   tailscale funnel 8711
-   ```
-   *(أو: `tailscale serve https / http://127.0.0.1:8711`)*
+```bash
+tailscale funnel 8711
+
+```
+
+
+*(أو: `tailscale serve https / http://127.0.0.1:8711`)*
 3. **اترك هذه النافذة مفتوحة** (يجب أن يظل نفق Tailscale Funnel قيد التشغيل).
 
 ##### الخطوة 3: الحصول على الرابط في إضافة Android Studio / IntelliJ
+
 1. افتح نافذة أداة **ComposeLintAI** في الشريط الجانبي.
 2. اضغط على زر **"Share Remote"**.
 3. ستظهر لك نافذة منبثقة تحتوي على **QR Code** ورابط الاتصال المشفر المباشر (`wss://...`).
 
 ##### الخطوة 4: الاتصال عبر الهاتف الذكي
+
 1. افتح تطبيقك (المدمج به ComposeLintAI Agent).
 2. اضغط على أيقونة وضع التصميم العائمة 🎨 ثم افتح **إعدادات الاتصال (Connection Settings)**.
 3. اختر تبويب **"Remote"**:
-   - اضغط على **"Scan QR"** وامسح الرمز مباشرة من شاشة الكمبيوتر، **أو**
-   - الصق الرابط يدوياً عبر زر **"Paste from Clipboard"**.
+* اضغط على **"Scan QR"** وامسح الرمز مباشرة من شاشة الكمبيوتر، **أو**
+* الصق الرابط يدوياً عبر زر **"Paste from Clipboard"**.
+
+
 4. اضغط على **"Connect Remote"** لبدء المزامنة الحية فوراً.
 
 > [!WARNING]
@@ -283,7 +312,9 @@ composebridge/
 ### 📲 خطوات دمج الـ Agent في تطبيقك
 
 #### 1. أضف المكتبات إلى مشروعك (عزل بيئة الإنتاج)
+
 انسخ مكتبي `composebridge-runtime-release.aar` و `composebridge-agent-release.aar` إلى مجلد `libs/` في تطبيقك:
+
 ```kotlin
 // app/build.gradle.kts
 dependencies {
@@ -293,39 +324,51 @@ dependencies {
     // 2. مكتبة الـ Agent وأدوات التعديل التفاعلية: تُضاف في وضع Debug فقط
     debugImplementation(files("libs/composebridge-agent-release.aar"))
 }
+
 ```
 
 ##### ⚠️ مشاريع Kotlin Multiplatform (KMP)
-إذا كان مشروعك يستهدف كلاً من Android و Desktop (KMP) وكنت تستخدم سجلات ComposeLintAI داخل `commonMain`، **لا تستخدم ملفات الـ `.aar`** (حيث إن مترجم الكمبيوتر Desktop لا يستطيع قراءة حزم `.aar` الخاصة بنظام Android). بدلاً من ذلك، استخدم الموديولات المصدرية كالتالي:
+
+إذا كان مشروعك يستهدف كلاً من Android و Desktop (KMP) وكنت تستخدم سجلات ComposeLintAI داخل `commonMain`، **لا تستخدم ملفات الـ `.aar**` (حيث إن مترجم الكمبيوتر Desktop لا يستطيع قراءة حزم `.aar` الخاصة بنظام Android). بدلاً من ذلك، استخدم الموديولات المصدرية كالتالي:
 
 1. انسخ مجلد `agent/runtime` إلى مشروعك (مثال: `composebridge-agent/runtime`).
 2. في ملف `settings.gradle.kts` (أو `settings.gradle`)، أضف موديول الـ runtime:
-   ```kotlin
-   include(":composebridge-runtime")
-   project(":composebridge-runtime").projectDir = file("composebridge-agent/runtime")
-   ```
+```kotlin
+include(":composebridge-runtime")
+project(":composebridge-runtime").projectDir = file("composebridge-agent/runtime")
+
+```
+
+
 3. في ملف `composebridge-agent/build.gradle.kts`، صدّر الـ runtime كتابعية `api`:
-   ```kotlin
-   kotlin {
-       sourceSets {
-           commonMain.dependencies {
-               api(project(":composebridge-runtime"))
-           }
-       }
-   }
-   ```
+```kotlin
+kotlin {
+    sourceSets {
+        commonMain.dependencies {
+            api(project(":composebridge-runtime"))
+        }
+    }
+}
+
+```
+
+
 4. في ملف `composeApp/build.gradle.kts`، اربط الـ agent في `commonMain`:
-   ```kotlin
-   kotlin {
-       sourceSets {
-           commonMain.dependencies {
-               implementation(project(":composebridge-agent"))
-           }
-       }
-   }
-   ```
+```kotlin
+kotlin {
+    sourceSets {
+        commonMain.dependencies {
+            implementation(project(":composebridge-agent"))
+        }
+    }
+}
+
+```
+
+
 
 #### 2. قم بتهيئته في MainActivity
+
 ```kotlin
 override fun onCreate(savedInstanceState: Bundle?) {
     super.onCreate(savedInstanceState)
@@ -336,9 +379,11 @@ override fun onCreate(savedInstanceState: Bundle?) {
         }
     }
 }
+
 ```
 
 #### 3. الاتصال والتعديل
+
 1. ثبّت التطبيق وشغّله على جهاز Android (أو المحاكي).
 2. اضغط على **الزر العائم 🔧** → وضع التصميم مفعل.
 3. المس أي عنصر Composable → يفتح وضع التركيز.
@@ -356,22 +401,28 @@ override fun onCreate(savedInstanceState: Bundle?) {
 > "ComposeLintAI uses Lazy Loading, so 34 MCP tools consume only ~176 tokens (<1% of context window)."
 
 ### العملاء المدعومون
-- ✅ **Google Antigravity IDE**
-- ✅ **Cursor**
-- ✅ **Claude Desktop**
-- ✅ **Cline / Continue**
+
+* ✅ **Google Antigravity IDE**
+* ✅ **Cursor**
+* ✅ **Claude Desktop**
+* ✅ **Cline / Continue**
 
 ### خطوات الإعداد والتكامل:
 
 #### الخطوة 1: تشغيل سيرفر MCP
+
 تأكد من تثبيت مكتبات السيرفر من مجلد `server`:
+
 ```bash
 cd server
 pip install -r requirements.txt
+
 ```
 
 #### الخطوة 2: إعداد ملف `mcp_config.json`
+
 أضف الإعداد التالي في ملف `mcp_config.json` داخل مجلد `.gemini/config/` أو مجلد إعدادات IDE / العميل الخاص بك:
+
 ```json
 {
   "mcpServers": {
@@ -385,11 +436,13 @@ pip install -r requirements.txt
     }
   }
 }
+
 ```
 
 > ⚠️ **ملاحظة هامة جداً:** أي تعديل على `mcp_config.json` يتطلب بدء محادثة جديدة (**New Chat**) في الوكيل حتى يتم تحميل الأدوات الـ 34 تلقائياً.
 
 #### خطوات الإعداد داخل Android Studio / Antigravity (UI Steps):
+
 1. افتح Android Studio / IntelliJ IDEA.
 2. اذهب إلى **Settings** (أو Preferences في الماك) → **Tools** → **AI** → **MCP Servers**.
 3. اضغط على تبويب **Installed**.
@@ -401,7 +454,7 @@ pip install -r requirements.txt
 ### الأدوات المتاحة (34 أداة MCP)
 
 | الفئة | الأدوات |
-|-------|---------|
+| --- | --- |
 | **الاستكشاف والتحليل** | `list_tokens`, `find_token_by_color`, `get_token_impact`, `get_token_siblings`, `get_all_token_groups`, `list_orphans`, `get_naming_convention` |
 | **التعديل الجراحي** | `set_token`, `set_text`, `add_token`, `rollback_last` |
 | **إعادة الهيكلة والأنماط** | `detect_conditional_variants`, `replace_pattern`, `list_applied_patterns`, `rollback_pattern`, `suggest_token_split` |
@@ -413,7 +466,7 @@ pip install -r requirements.txt
 ## ⚠️ دعم المنصات (الإصدار v1.1.6)
 
 | الميزة | Android | Desktop | iOS |
-|--------|:-------:|:-------:|:---:|
+| --- | --- | --- | --- |
 | **خادم MCP (الذكاء الاصطناعي)** | ✅ | ✅ | ✅ |
 | **إضافة بيئة التطوير** | ✅ | ✅ | ✅ |
 | **التعديل الحي على الهاتف** | ✅ | ❌ | ❌ |
@@ -423,27 +476,28 @@ pip install -r requirements.txt
 ---
 
 ## 🔎 عبارات البحث التي يحلها هذا المشروع
-- تعديل Jetpack Compose بدون إعادة تجميع
-- بديل Hot Reload لـ Compose
-- فاحص تخطيط تفاعلي لـ Android
-- تعديل واجهة حي على جهاز Android حقيقي
-- مزامنة design tokens إلى كود Kotlin
-- توليد واجهة Compose من JSON
+
+* تعديل Jetpack Compose بدون إعادة تجميع
+* بديل Hot Reload لـ Compose
+* فاحص تخطيط تفاعلي لـ Android
+* تعديل واجهة حي على جهاز Android حقيقي
+* مزامنة design tokens إلى كود Kotlin
+* توليد واجهة Compose من JSON
 
 ---
 
 ## ⚠️ القيود الصادقة والحدود التشغيلية (Honest Limitations)
 
 > 📖 **الإفصاح الفني الشامل:** للاطلاع على كامل الحدود التشغيلية والمعمارية بدقة وشفافية، راجع **[LIMITATIONS.md](LIMITATIONS.md)**.
-> 
 > ⚠️ **تنبيه صادق:** **الاتصال عن بُعد ميزة تجريبية (Remote Connection is experimental).** كما أن الأداة **تتوقف بأمان تام** (`NEEDS_MANUAL_MAPPING`) وترفض التعديل العشوائي إذا لم تجد ملفات التصميم (الألوان، الأبعاد، النصوص) حتى تقوم بتحديدها في تبويب **Discovery** لحماية مشروعك من التلوث البرمجي.
 
-- **استقرار الاتصال عن بُعد:** ميزة الاتصال عبر الإنترنت تجريبية. اتصالات USB المباشرة هي الخيار الموصى به للاستقرار التام.
-- **إلزامية مسار التصميم عند الغياب:** لن تكتب الأداة في أي ملف عشوائي إذا غابت ملفات الأنماط المركزية.
+* **استقرار الاتصال عن بُعد:** ميزة الاتصال عبر الإنترنت تجريبية. اتصالات USB المباشرة هي الخيار الموصى به للاستقرار التام.
+* **إلزامية مسار التصميم عند الغياب:** لن تكتب الأداة في أي ملف عشوائي إذا غابت ملفات الأنماط المركزية.
 
 ---
 
 ## 📜 الترخيص
+
 موزّع تحت رخصة [Apache License 2.0](https://github.com/TechsOneAi/ComposeLintAI/blob/main/LICENSE).
 
 ---
@@ -453,21 +507,30 @@ pip install -r requirements.txt
 يقدم ComposeLintAI v1.1.6 ميزة الاتصال عن بُعد الآمن باستخدام تقنية **Tailscale Funnel** المبنية على بروتوكول WireGuard والتشفير الكامل. يمكنك الآن معاينة وتعديل واجهات Compose مباشرة على الهواتف الحقيقية عبر شبكات الإنترنت الخارجية وبيانات الهاتف دون الحاجة لكابل USB.
 
 ### 1. المتطلبات الأساسية
-- قم بتثبيت **Tailscale** على حاسوب التطوير: [https://tailscale.com/download](https://tailscale.com/download)
-- سجل الدخول وشغل الخدمة: `tailscale up`
-- تأكد من تفعيل خاصية [Tailscale Funnel](https://tailscale.com/kb/1223/funnel) لحسابك.
+
+* قم بتثبيت **Tailscale** على حاسوب التطوير: [https://tailscale.com/download](https://tailscale.com/download)
+* سجل الدخول وشغل الخدمة: `tailscale up`
+* تأكد من تفعيل خاصية [Tailscale Funnel](https://tailscale.com/kb/1223/funnel) لحسابك.
 
 ### 2. تفعيل المشاركة من بيئة التطوير (Android Studio Plugin)
+
 1. افتح نافذة **ComposeLintAI** في أندرويد ستوديو.
 2. انقر على **▶ Start Bridge** لتشغيل السيرفر المحلي مع التوكن الديناميكي العشوائي.
 3. انقر على زر **🌍 Share Remote** في شريط الأدوات:
-   - ستقوم الإضافة بتشغيل نفق `tailscale funnel 8711 --bg` تلقائياً.
-   - ستظهر نافذة منبثقة تحتوي على رمز **QR Code** يضم رابط الاتصال الآمن `wss://<node>.<tailnet>.ts.net` وتوكن المصادقة الديناميكي.
+* ستقوم الإضافة بتشغيل نفق `tailscale funnel 8711 --bg` تلقائياً.
+* ستظهر نافذة منبثقة تحتوي على رمز **QR Code** يضم رابط الاتصال الآمن `wss://<node>.<tailnet>.ts.net` وتوكن المصادقة الديناميكي.
+
+
 4. يمكنك نسخ الرابط أو التوكن بنقرة زر، أو إيقاف المشاركة بالنقر على **Stop Sharing**.
 
 ### 3. الاتصال من تطبيق الهاتف (ComposeLintAI Agent)
+
 1. افتح تطبيقك (في وضع Debug) المزود بـ `ComposeLintAIAgent`.
 2. انقر على الزر العائم **🎨** لإظهار شريط الأدوات، ثم انقر على أيقونة **🌍**.
 3. انقر على **📷 مسح QR أو لصق من الحافظة** (أو الصق JSON مباشرة).
 4. سيتصل الوكيل فوراً بالسيرفر عبر بروتوكول مشفر `wss://` ويبدأ المزامنة الحية للتصميم.
 5. للعودة للاتصال المحلي السلكي، اضغط على **محلي (127.0.0.1)** في أي وقت.
+
+```
+
+```
